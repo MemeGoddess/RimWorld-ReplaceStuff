@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <WallPlus.Designator>换墙材质</WallPlus.Designator>
+  <WallPlus.DesignatorDesc>选择材料，再点击或框选已有的殖民地墙。建造人员会原地换材，并把旧墙的材料退到附近。用「取消」撤销换材订单。</WallPlus.DesignatorDesc>
+  <WallPlus.MaterialOption>{0}（每面 {1}）</WallPlus.MaterialOption>
+  <WallPlus.NoAvailableMaterial>当前地图上没有足够建造一面墙的可用材料。</WallPlus.NoAvailableMaterial>
+  <WallPlus.NeedOwnedWall>需要已建好的殖民地墙，且墙上没有其他施工框架。</WallPlus.NeedOwnedWall>
+  <WallPlus.AlreadyMaterial>这面墙已经是这种材质。</WallPlus.AlreadyMaterial>
+  <WallPlus.AlreadyOrdered>这面墙已经有换材订单。</WallPlus.AlreadyOrdered>
+</LanguageData>
