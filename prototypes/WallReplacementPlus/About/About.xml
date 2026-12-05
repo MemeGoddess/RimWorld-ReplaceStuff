@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Replace Stuff 换墙Plus</name>
+  <author>宋之前先唐完 &amp; GPT sol 6.2</author>
+  <packageId>ads1453.wallreplacementplus</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>在「建筑 → 结构」选择「换墙材质」，从带图标的可用材料菜单挑选，再点击或拖选已建好的殖民地墙。施工完毕会原地换材并返还旧墙材料，保留原墙、屋顶和血量比例。支持取消施工。</description>
+</ModMetaData>

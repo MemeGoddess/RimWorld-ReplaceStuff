@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <DesignationDef>
+    <defName>WallPlus_Replace</defName>
+    <texturePath>WallPlus/ChangeWallMaterial</texturePath>
+    <targetType>Thing</targetType>
+    <removeIfBuildingDespawned>true</removeIfBuildingDespawned>
+    <designateCancelable>true</designateCancelable>
+  </DesignationDef>
+  <WorkGiverDef>
+    <defName>WallPlus_UpgradeWall</defName>
+    <label>change wall materials</label>
+    <giverClass>WallReplacementPlus.WorkGiver_UpgradeWall</giverClass>
+    <workType>Construction</workType>
+    <priorityInType>81</priorityInType>
+    <scanThings>true</scanThings>
+    <verb>change wall material</verb>
+    <gerund>changing wall material</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+  </WorkGiverDef>
+  <JobDef>
+    <defName>WallPlus_Deliver</defName>
+    <driverClass>WallReplacementPlus.JobDriver_UpgradeWall</driverClass>
+    <reportString>delivering materials for TargetA.</reportString>
+  </JobDef>
+  <JobDef>
+    <defName>WallPlus_Upgrade</defName>
+    <driverClass>WallReplacementPlus.JobDriver_UpgradeWall</driverClass>
+    <reportString>changing the material of TargetA.</reportString>
+  </JobDef>
+</Defs>
