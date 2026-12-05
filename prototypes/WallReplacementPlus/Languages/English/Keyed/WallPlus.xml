@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <WallPlus.Designator>Change wall material</WallPlus.Designator>
+  <WallPlus.DesignatorDesc>Choose a material, then click or drag across existing colony walls. Builders replace the material in place and return the old wall material nearby. Use Cancel to remove an order.</WallPlus.DesignatorDesc>
+  <WallPlus.MaterialOption>{0} ({1} per wall)</WallPlus.MaterialOption>
+  <WallPlus.NoAvailableMaterial>This map has no available material in sufficient quantity for one wall.</WallPlus.NoAvailableMaterial>
+  <WallPlus.NeedOwnedWall>Requires a free, completed colony wall.</WallPlus.NeedOwnedWall>
+  <WallPlus.AlreadyMaterial>This wall already uses that material.</WallPlus.AlreadyMaterial>
+  <WallPlus.AlreadyOrdered>This wall already has a material change order.</WallPlus.AlreadyOrdered>
+</LanguageData>
