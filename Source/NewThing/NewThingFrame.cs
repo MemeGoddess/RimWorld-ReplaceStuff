@@ -96,6 +96,11 @@ namespace Replace_Stuff.NewThing
 			{
 				if (newDef != null)
 				{
+					// Loft beds can share the same cells with a regular bed.
+					static bool IsLoftBed(ThingDef def) => def.defName is "LoftBed" or "DoubleLoftBed";
+					if (newDef.IsBed && oldDef.IsBed && IsLoftBed(newDef) != IsLoftBed(oldDef))
+						return false;
+
 					if (GenConstruct.HasMatchingReplacementTag(newDef, oldDef))
 					{
 						_replacementCache.Add((newDef, oldDef), true);
