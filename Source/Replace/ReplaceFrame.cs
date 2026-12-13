@@ -262,6 +262,7 @@ namespace Replace_Stuff
 	public static class Virtualize_CompleteConstruction
 	{
 		//public void CompleteConstruction(Pawn worker)
+		[HarmonyPriority(Priority.Low)]
 		public static bool Prefix(Frame __instance, Pawn worker)
 		{
 			if (__instance is ReplaceFrame replaceFrame)
